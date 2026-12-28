@@ -1,0 +1,59 @@
+# ARIA - keep private data and machine-specific files out of GitHub
+# Personal / secret
+.env
+aria_user.json
+master.json
+security/
+vault/
+aria.db
+aria.db-*
+aria_memory.db
+*.db
+*.sqlite
+sessions/
+logs/
+*.log
+aria_update_report.txt
+aria_pc_control_last.txt
+aria_ui_settings.json
+aria_manager_settings.json
+voice_config.json
+keep_warm.json
+# Machine-specific (rebuilt on each PC)
+aria_hardware_profile.json
+aria_python.txt
+setup_log.txt
+aria_launch_log.txt
+# Big or generated
+venv*/
+.venv/
+__pycache__/
+*.pyc
+models/
+projects/
+downloads/
+aria_downloads/
+code_manager_output/
+studio_output/
+meshroom_work/
+pasted_screenshots/
+sandbox/
+research/
+DeepResearch/
+brain/
+obj/
+_dead_duplicates/
+Replaced files*/
+# Backups, update zips, builds, test output
+*.bak
+*.bak_*
+ARIA_*.zip
+*.zip
+Generic_ARIA_Setup.exe
+ARIA_Install.exe
+setup.exe
+Output/
+_*.txt
+_*.png
+_*.glb
+render_debug.log
